@@ -1,8 +1,10 @@
 <h1 align="center">어떻게 깃을 사용하는지 빠르게 알아봅시다</h1>
 
-<p align="center"><img src="https://www.pigno.se/static/assets/images/octocat.svg" width="240"</p>
+<p align="center"><img src="https://www.pigno.se/static/assets/images/octocat.svg" width="240" /></p>
 
 <p align="center">Quick learn How to use the Git</p>
+
+<p align="center"><a href="https://www.pigno.se/barn/tutorial-git/docs" target="_blank">가이드 페이지에서 보기</a></p>
 
 ## :innocent: 바쁘잖아요 다들
 
@@ -30,7 +32,7 @@
 
 ### 도대체 깃헙(GitHub)이 뭐야!?
 
-- 디자이너에게는 [Dribbble](https://dribbble.com/), 데이터사이언티스트에게는 [Kaggle](https://www.kaggle.com/)이 있듯이 개발자에게는 [깃헙 (Github)](https://github.com)가 있습니다.
+- 디자이너에게는 [Dribbble](https://dribbble.com/), 데이터사이언티스트에게는 [Kaggle](https://www.kaggle.com/)이 있듯이 개발자에게는 [깃헙 (Github)](https://github.com)이 있습니다.
 - 여러분이 퇴근길에 페이스북으로 글을 둘러보며 좋아요 하듯이 개발자들은 깃헙으로 [스타(star)](https://help.github.com/articles/about-stars/)를 날립니다.
 - ~진짜 퇴근길에 깃헙 들어가는 개발자가 있다면 :scream:~
 - 깃헙(Github)랑 깃(Git)은 다른 것입니다. 깃헙이 깃을 기반으로 온라인으로 서비스하는 형태입니다.
@@ -215,8 +217,6 @@ $ git reset HEAD^ --soft
 - `git reset` 다음 인수로는 되돌리는 버전의 위치를 가리킵니다.
 - 현재위치(HEAD)를 기준하여 상대적인 위치를 설정하거나, 특정 버전 리비전 고유의 해시값을 지정합니다.
 - HEAD를 확인하시고 싶으면 `git reflog` 명령을 이용합니다.
-
- ![Git reset options](https://www.pigno.se/static/assets/images/git_tutorial_reset.gif)
 
 - `git reset`의 옵션 중 리셋 특성을 정하는 `--soft, --hard, --mixed` 옵션이 있습니다.
 - 위 옵션은 아래에서 자세히 설명합니다.
