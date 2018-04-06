@@ -1,6 +1,6 @@
 <h1 align="center">어떻게 깃을 사용하는지 빠르게 알아봅시다</h1>
 
-<blockquote align="center">Quick learn How to use the Git</blockquote>
+<p align="center">Quick learn How to use the Git</p>
 
 - 읽는데 걸리는 예상시간 `15분`
 - 다 외우기 위하여 반복 학습이 필요한 횟수 `3번`
@@ -396,3 +396,9 @@ Strawberry
 $ git add *
 $ git commit -m "Solved the conflict issue."
 ```
+
+## 라이센스
+
+![cc license](http://i.creativecommons.org/l/by/4.0/88x31.png)
+
+이 가이드는 Creative Commons Attribution 4.0 (CCL 4.0)을 따릅니다.
