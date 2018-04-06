@@ -323,8 +323,6 @@ I'm a file.
 Inserted new line from the sub branch.
 ```
 
-- 자세한 부분은 해당 깃의 `Tutorial/Merge`를 참고해주세요.
-
 ```bash
 $ git checkout -f master
 $ git merge sub
@@ -347,7 +345,6 @@ Inserted new line from the sub branch.
 
 - git으로 merge, rebase 수행시 충돌(conflict)가 발생 할 수 있습니다.
 - 이는 같은 조상을 기준으로, 서로 다른 두개의 브랜치가 같은 소스코드를 변경했을 때 발생합니다.
-- 아래는 샘플 환경입니다. `Tutorial/Conflict`를 참고해주세요.
 
 ```plaintext
 * master -> some_file.txt의 내용
@@ -355,7 +352,7 @@ Apple
 ```
 
 - 위는 `master` 브랜치의 some_file.txt의 내용이다.
-- 아래는 해당 브랜치를 복제한 `sub` 브랜치이며, 복제 이후 한번 내용을 수정하였다.
+- 아래는 해당 브랜치를 복제한 `sub` 브랜치이며, 복제 이후 한번 내용을 수정하였습니다.
 
 ```plaintext
 * sub -> some_file.txt의 내용
