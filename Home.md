@@ -22,7 +22,7 @@
 - 지속적인 통합 (Continuous Integration) 지원.
 - Visual Studio, Jetbrains IntelliJ, Android Studio 등 대부분의 IDE에서 git 연동 제공.
 
-- **요약**: 협업을 위해서, 개발에서 사용
+- **요약**: 협업을 위해서, 개발에서 사용, 두명 이상이 똑똑하게 소스를 공유고 고친 소스들을 합치세요!
 
 ### 도대체 깃헙(GitHub)이 뭐야!?
 
