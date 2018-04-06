@@ -1,58 +1,60 @@
-# Tutorial GIT
+<h1 align="center">어떻게 깃을 사용하는지 빠르게 알아봅시다</h1>
 
-[![Join the chat at https://gitter.im/KennethanCeyer/tutorial-git](https://badges.gitter.im/KennethanCeyer/tutorial-git.svg)](https://gitter.im/KennethanCeyer/tutorial-git?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-
-### 어떻게 깃을 사용하는지 빠르게 알아봅시다.
-> Quick learn How to use the Git.
+<blockquote align="center">Quick learn How to use the Git</blockquote>
 
 - 읽는데 걸리는 예상시간 `15분`
 - 다 외우기 위하여 반복 학습이 필요한 횟수 `3번`
 
-- 개발 회사에 다니시지만 Git을 모르신다면 바로 읽어주세요.
-- Git을 도입할지 망설이시는 관리자, 담당자분들은 바로 읽어주세요.
-- 2명이상의 협업을 하는 스타트업, 인디 개발자는 도입을 고려해주세요.
 
-- 잘못 기술되었거나, 추가되었으면 하는 내용은 kennethan@nhpcw.com으로 형식 상관없이 보내주시면
- 
- 3일 내 반영하(도록 노력하)겠습니다.
+## 누가 읽어야 할까요
 
-### 시작하며
+- 개발 회사에 일하는 Git을 모르시는 개발자.
+- Git을 도입할지 망설이시는 관리자, 담당자.
+- 2명이상의 협업을 하는 스타트업 담당자, 인디 개발자는 도입을 고려해주세요.
 
-##### 깃을 왜 사용하죠?
+## 시작하며
+
+### 깃을 왜 사용하죠?
 
 - 빠른 협업환경 조성
-- 누가 언제 무엇을 왜 수정했는지 코드리뷰가 가능.
-- IssueTracker 및 Migrate 연동 지원.
-- GitHub를 이용하여 자신의 git을 쉽게 전파, 공유가 가능.
-- Continuous Integration (지속적인 통합) 지원.
-- VisualStudio, Eclipse, Android Studio 등 많은 부분에서 Git연동 제공.
+- 누가, 언제, 무엇을, 왜, 어떻게 수정했는지 코드리뷰가 가능.
+- 이슈트래커 (Issue Tracker) 지원.
+- 깃헙 (GitHub)을 이용하여 자신의 git을 쉽게 공유 가능.
+- 지속적인 통합 (Continuous Integration) 지원.
+- Visual Studio, Jetbrains IntelliJ, Android Studio 등 대부분의 IDE에서 git 연동 제공.
 
-- **결국 대게는 협업을 위해서 사용**
+- **요약**: 협업을 위해서, 개발에서 사용
 
-##### 깃이 어떤 역할을 하는건가요?
+### 도대체 깃헙(GitHub)이 뭐야!?
 
-- 소스 병합
-- 소스 리비전 관리
-- 소스 릴리즈
-- 소스 태깅
-- 소스 기록, 업로드
-- 소스 변경사항 검토
+- 디자이너에게는 [Dribbble](https://dribbble.com/), 데이터사이언티스트에게는 [Kaggle](https://www.kaggle.com/)이 있듯이 개발자에게는 [깃헙 (Github)](https://github.com)가 있습니다.
+- 여러분이 퇴근길에 페이스북으로 글을 둘러보며 좋아요 하듯이 개발자들은 깃헙으로 [스타(star)](https://help.github.com/articles/about-stars/)를 날립니다.
+- ~진짜 퇴근길에 깃헙 들어가는 개발자가 있다면 :scream:~
+- 깃헙(Github)랑 깃(Git)은 다른 것입니다. 깃헙이 깃을 기반으로 온라인으로 서비스하는 형태입니다.
+- 쉽게 생각해서 Microsoft® Office를 Office 365로 서비스하는 것과 비슷하다 생각해주세요.
 
-##### 깃은 어디에서 지원하나요?
+### 깃이 어떤 역할을 하는건가요?
 
-- Windows
-- Mac
-- Linux, Unix 계열
+- 소스 병합 (merge, rebase)
+- 소스 리비전 관리 (reset, commit, branch)
+- 소스 릴리즈 (push)
+- 소스 태깅 (tag)
+- 소스 변경사항 검토 (diff, log)
 
-----
+### 깃은 어디에서 지원하나요?
 
-### 깃의 기능
+- 윈도우즈 (Windows)
+- 맥 (OS X)
+- 리눅스 (Ubuntu, CentOS, Redhat, Debian, etc)
+- 유닉스 (FreeBSD, Solaris, etc)
 
-#### 깃의 설정 (클라이언트)
+## 주요기능
+
+### 설정
 - 처음 시작하는 것이라면 git의 config 과정을 진행해야합니다.
 - `git config` 명령어를 이용하여 계정에 대한 정보를 설정합니다.
 
- ```bash
+```bash
 $ git config --global user.name "Kenneth"
 $ git config --global user.email "kennethan@nhpcw.com"
 ```
@@ -61,30 +63,28 @@ $ git config --global user.email "kennethan@nhpcw.com"
 - 혹여나 GitHub에서 클론을 받은경우 이 작업은 필요하지 않습니다.
 - 아래 샘플 코드를 확인해주세요.
 
- ```bash
+```bash
 $ git init
 ```
-- `git init`을 하셨으면 Git 리모트를 설정하실 수 있습니다.
-- Git 리모트란 Git을 원격저장소에 저장하는 앤드포인트를 의미합니다.
+- `git init`을 하셨으면 git 리모트를 설정하실 수 있습니다.
+- git 리모트란 git을 원격저장소에 저장하는 앤드포인트를 의미합니다.
 
- ```bash
+```bash
 $ git remote add origin https://github.com/KennethanCeyer/tutorial.git
 ```
 
-- 깃의 리모트 URL을 이용하여 원격저장소에 저장된 파일을 컴퓨터로 복사해올 수 있습니다.
-- 이때 `git clone`을 사용하여 복사를 시작합니다.
+- git 리모트 URL을 이용하여 원격저장소에 저장된 파일을 컴퓨터로 복사해올 수 있습니다.
+- 이때 `git clone` 명령어를 사용하여 복사를 시작합니다.
 
- ```bash
+```bash
 $ git clone https://github.com/KennethanCeyer/tutorial.git
 ```
 
-- `git clone`을 통해 원격파일을 복사해오면, origin에는 기본적으로 클론해온 리모트 URL이 저장되있습니다.
+- `git clone`을 통해 원격파일을 복사해오면, `origin` 에는 기본적으로 클론해온 리모트 URL이 저장되있습니다.
 
-----
+### SSH 설정
 
-#### SSH 접속설정
-
-- 깃 연결을 보다 안전하고 빠르게 하기 위해서는 `SSH Key` 등록을 권장합니다.
+- git 연결을 보다 안전하고 빠르게 하기 위해서는 `SSH Key` 등록을 권장합니다.
 - 이미 존재하는 문서로 [SSH 생성 가이드](https://git-scm.com/book/ko/v1/Git-%EC%84%9C%EB%B2%84-SSH-%EA%B3%B5%EA%B0%9C%ED%82%A4-%EB%A7%8C%EB%93%A4%EA%B8%B0)를 참고하시거나 아래 절차를 따라주시면 됩니다.
 - 우선 `ssh-keygen`으로 SSH Key를 생성하시면 됩니다.
 
